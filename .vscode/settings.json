@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "Asteroids.sln"
+    "dotnet.defaultSolution": "Asteroids.slnx"
 }
